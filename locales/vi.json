@@ -1,0 +1,148 @@
+{
+  "language_name": "🇻🇳 Tiếng Việt",
+  "buttons": {
+    "lang_vi": "🇻🇳 Tiếng Việt",
+    "lang_en": "🇬🇧 English",
+    "male": "👨 Nam",
+    "female": "👩 Nữ",
+    "goal_bulk": "💪 Tăng cơ (Bulk)",
+    "goal_cut": "🔥 Giảm mỡ (Cut)",
+    "goal_maintain": "⚖️ Giữ dáng & Khỏe mạnh",
+    "env_home": "🏠 Tập tại nhà (Home)",
+    "env_gym": "🏋️ Phòng Gym",
+    "eq_bodyweight": "Trọng lượng cơ thể (Bodyweight)",
+    "eq_backpack": "Balo sách / Chai nước",
+    "eq_dumbbells": "Tạ đơn (Dumbbells)",
+    "eq_pullup_bar": "Xà đơn (Pull-up bar)",
+    "eq_bands": "Dây kháng lực (Bands)",
+    "eq_bench": "Ghế / Ghế băng",
+    "done": "✅ Xong",
+    "freq_3": "3 buổi / tuần",
+    "freq_4": "4 buổi / tuần",
+    "freq_5": "5 buổi / tuần",
+    "rem_0630": "⏰ 06:30",
+    "rem_1700": "⏰ 17:00",
+    "rem_1730": "⏰ 17:30",
+    "rem_1830": "⏰ 18:30",
+    "rem_custom": "⌨️ Tự nhập giờ (HH:MM)",
+    "rem_off": "🔕 Tắt nhắc nhở",
+    "complete_workout": "🏁 Hoàn thành buổi tập",
+    "guide": "📖 Hướng dẫn chi tiết",
+    "swap_menu": "🔄 Đổi bài tập",
+    "timer_60": "⏱ Nghỉ 60s",
+    "timer_90": "⏱ Nghỉ 90s",
+    "timer_120": "⏱ Nghỉ 120s",
+    "prev": "◀️ Bài trước",
+    "next": "Bài sau ▶️",
+    "back_to_workout": "⬅️ Quay lại buổi tập",
+    "open_today": "🏋️ Mở lịch tập hôm nay",
+    "cancel": "❌ Hủy"
+  },
+  "onboarding": {
+    "welcome": "👋 Chào mừng bạn đến với **AI Fitness Coach Bot**!\nTôi sẽ thiết kế giáo án tập luyện & dinh dưỡng cá nhân hóa cho riêng bạn.\n\nTrước tiên, hãy chọn ngôn ngữ hiển thị:",
+    "choose_gender": "Tuyệt vời! Bạn hãy chọn **giới tính** của mình:",
+    "ask_age": "Nhập **tuổi** của bạn (ví dụ: `24`, từ 13 đến 90):",
+    "invalid_age": "⚠️ Tuổi không hợp lệ. Vui lòng nhập một số nguyên từ `13` đến `90`.",
+    "ask_height": "Nhập **chiều cao** của bạn theo đơn vị **cm** (ví dụ: `172`, từ 100 đến 250):",
+    "invalid_height": "⚠️ Chiều cao không hợp lệ. Vui lòng nhập số từ `100` đến `250` (cm).",
+    "ask_weight": "Nhập **cân nặng** hiện tại của bạn theo **kg** (ví dụ: `68.5`, từ 30 đến 250):",
+    "invalid_weight": "⚠️ Cân nặng không hợp lệ. Vui lòng nhập số từ `30` đến `250` (kg).",
+    "choose_goal": "🎯 Mục tiêu tập luyện chính của bạn là gì?",
+    "choose_env": "📍 Bạn sẽ tập luyện ở đâu?",
+    "choose_equipment": "🧰 Chọn **các dụng cụ** bạn có sẵn ở nhà (bấm để bật/tắt, sau đó bấm **Xong**):",
+    "equipment_required": "⚠️ Bạn cần chọn ít nhất 1 mục (ví dụ: Trọng lượng cơ thể).",
+    "choose_frequency": "📅 Bạn muốn tập **bao nhiêu buổi mỗi tuần**?",
+    "choose_reminder": "🔔 Bạn muốn bot **nhắc nhở tập luyện** lúc mấy giờ mỗi ngày? (Múi giờ: `{tz}`)",
+    "ask_custom_time": "⌨️ Nhập giờ nhắc theo định dạng 24h `HH:MM` (ví dụ: `07:15` hoặc `19:00`):",
+    "invalid_time": "⚠️ Định dạng giờ không hợp lệ. Vui lòng nhập đúng dạng `HH:MM` (ví dụ `06:45`, `18:30`).",
+    "cancelled": "Đã hủy thiết lập hồ sơ. Gõ /start hoặc /profile bất cứ lúc nào để bắt đầu lại.",
+    "summary_title": "🎉 **Hồ sơ & Giáo án của bạn đã sẵn sàng!**",
+    "summary_body": "👤 **Thông số:** {gender} | {age} tuổi | {height} cm | {weight} kg\n📊 **BMI:** {bmi} ({bmi_status}) | **TDEE:** ~{tdee} kcal/ngày\n🎯 **Mục tiêu:** {goal} → **{target_kcal} kcal** | **{protein_g}g Protein**/ngày\n📍 **Địa điểm:** {env}\n🧰 **Dụng cụ:** {equipment}\n📅 **Tần suất:** {freq} buổi/tuần ({split_name})\n🔔 **Nhắc nhở:** {reminder}\n\nGõ /today để bắt đầu buổi tập hôm nay hoặc /plan để xem cả tuần!"
+  },
+  "labels": {
+    "gender_male": "Nam",
+    "gender_female": "Nữ",
+    "goal_bulk": "Tăng cơ (Bulk)",
+    "goal_cut": "Giảm mỡ (Cut)",
+    "goal_maintain": "Giữ dáng & Khỏe mạnh",
+    "env_home": "Tại nhà",
+    "env_gym": "Phòng Gym",
+    "reminder_off": "Đang tắt",
+    "bmi_under": "Thiếu cân",
+    "bmi_normal": "Bình thường",
+    "bmi_over": "Thừa cân",
+    "bmi_obese": "Béo phì",
+    "split_3": "Full Body (Thứ 2 - 4 - 6)",
+    "split_4": "Upper / Lower (Thứ 2 - 3 - 5 - 6)",
+    "split_5": "Push / Pull / Legs / Upper / Lower (Thứ 2 - 6)",
+    "days": {
+      "0": "Thứ 2",
+      "1": "Thứ 3",
+      "2": "Thứ 4",
+      "3": "Thứ 5",
+      "4": "Thứ 6",
+      "5": "Thứ 7",
+      "6": "Chủ nhật"
+    },
+    "muscles": {
+      "chest": "Ngực",
+      "back": "Lưng",
+      "shoulders": "Vai",
+      "legs": "Chân",
+      "arms": "Tay",
+      "core": "Bụng / Core"
+    }
+  },
+  "workout": {
+    "no_profile": "⚠️ Bạn chưa có hồ sơ tập luyện. Hãy gõ /start để thiết lập trong 30 giây nhé!",
+    "rest_day": "🌿 **Hôm nay ({day_name}) là ngày nghỉ phục hồi!**\n\nCơ bắp phát triển khi bạn nghỉ ngơi. Gợi ý hôm nay:\n• Đi bộ nhẹ 20–30 phút\n• Giãn cơ cổ, vai, lưng dưới và gân kheo 10 phút\n• Uống đủ 2–2.5L nước và ngủ đủ 7–8 tiếng.\n\nGõ /plan để xem lịch tập cả tuần hoặc /nutrition để xem dinh dưỡng.",
+    "today_header": "🏋️ **LỊCH TẬP HÔM NAY ({day_name})**\n📌 Buổi: **{session_name}**\n⏱ Nghỉ giữa hiệp gợi ý: **{rest_sec}s**\n\nBấm vào từng bài bên dưới để đánh dấu hoàn thành:",
+    "exercise_line": "{status} {idx}. **{name}** — `{sets} hiệp x {reps}`",
+    "completed_banner": "\n\n🏆 **Tuyệt vời! Bạn đã hoàn thành buổi tập hôm nay!**",
+    "already_completed": "✅ Buổi tập hôm nay đã được ghi nhận hoàn thành trước đó rồi!",
+    "marked_complete": "🎉 Chúc mừng! Đã lưu buổi tập hôm nay vào lịch sử. Streak của bạn tiếp tục tăng!",
+    "plan_header": "📅 **GIÁO ÁN TUẦN CỦA BẠN** ({split_name})\n",
+    "plan_day_header": "\n🔹 **{day_name} — {session_name}**",
+    "plan_rest_day": "🔹 **{day_name}** — 🌿 Nghỉ phục hồi",
+    "guide_header": "📖 **HƯỚNG DẪN KỸ THUẬT ({idx}/{total})**\n\n🏋️ **{name}**\n🎯 Nhóm cơ: {muscle} | Mức độ: {difficulty}\n📊 Khối lượng: `{sets} hiệp x {reps}` | Nghỉ: `{rest}s`\n\n{instructions}",
+    "swap_choose": "🔄 Chọn bài tập bạn muốn **đổi sang bài khác** (cùng nhóm cơ & dụng cụ):",
+    "swap_success": "✅ Đã đổi **{old_name}** ➜ **{new_name}**!",
+    "swap_none": "ℹ️ Hiện không còn bài tập thay thế nào khác phù hợp với dụng cụ của bạn cho nhóm cơ này.",
+    "timer_started": "⏱ Đã bắt đầu đếm ngược nghỉ **{seconds} giây**. Cứ thở đều, bot sẽ báo ngay khi hết giờ!",
+    "timer_done": "🔔 **HẾT GIỜ NGHỈ ({seconds}s)!** Vào hiệp tiếp theo thôi nào 💪"
+  },
+  "nutrition": {
+    "header": "🥗 **PHÂN TÍCH DINH DƯỠNG & THỰC ĐƠN GỢI Ý**",
+    "metrics": "📊 **Chỉ số cơ thể:**\n• BMI: **{bmi}** ({bmi_status})\n• BMR (Năng lượng nền): **{bmr} kcal/ngày**\n• TDEE (Tiêu hao thực tế): **{tdee} kcal/ngày**\n\n🎯 **Mục tiêu ({goal}):**\n• Calo mục tiêu: **{target_kcal} kcal/ngày**\n• Protein: **{protein_g}g** | Carb: **{carbs_g}g** | Fat: **{fat_g}g**",
+    "menu_bulk": "\n\n🍚 **Gợi ý thực đơn Việt Nam (Tăng cơ):**\n• **Sáng:** Phở bò nạm/tái ít bánh + 2 trứng luộc (hoặc yến mạch + sữa tươi + 1 quả chuối)\n• **Trưa:** 2 chén cơm trắng + 180g ức gà/thịt nạc rim + rau cải luộc + 1 quả chuối\n• **Trước tập (45p):** 1 củ khoai lang nhỏ hoặc 1 lát bánh mì bơ đậu phộng\n• **Tối:** 1.5–2 chén cơm + 180g cá hồi/cá thu/thịt bò + canh rau ngót/bí đỏ",
+    "menu_cut": "\n\n🥗 **Gợi ý thực đơn Việt Nam (Giảm mỡ):**\n• **Sáng:** 2 trứng ốp la/luộc + 1 lát bánh mì đen + dưa leo/cà chua\n• **Trưa:** 1 chén cơm gạo lứt (hoặc cơm trắng vừa) + 180g ức gà áp chảo + nhiều rau xanh luộc\n• **Xế chiều:** 1 hộp sữa chua Hy Lạp/không đường + ít hạt hạnh nhân hoặc 1 quả táo\n• **Tối:** 150g cá hấp/tôm/đậu hũ + salad hoặc rau củ luộc (hạn chế tinh bột tối)",
+    "menu_maintain": "\n\n🍱 **Gợi ý thực đơn Việt Nam (Giữ dáng):**\n• **Sáng:** Bún/miến gà ít dầu mỡ hoặc bánh mì trứng rau củ\n• **Trưa:** 1.5 chén cơm + 150g thịt nạc/cá kho + canh chua/rau luộc\n• **Chiều:** 1 ly sữa đậu nành không đường hoặc trái cây tươi\n• **Tối:** 1 chén cơm + 150g đạm (cá, đậu hũ, gà) + rau xanh xào ít dầu"
+  },
+  "stats": {
+    "header": "📈 **THỐNG KÊ TẬP LUYỆN & CÂN NẶNG**",
+    "body": "🔥 **Chuỗi ngày tập (Streak):** {streak} ngày liên tiếp\n📅 **Tuần này:** {week_count} buổi hoàn thành\n🗓 **Tháng này:** {month_count} buổi hoàn thành\n🏆 **Tổng cộng:** {total_count} buổi\n\n⚖️ **Cân nặng hiện tại:** {current_weight} kg\n📉 **Thay đổi gần nhất:** {weight_diff}",
+    "no_weight_diff": "Chưa có dữ liệu cũ để so sánh",
+    "weight_usage": "⚠️ Cách dùng: `/weight <số_kg>` (ví dụ: `/weight 67.5`).",
+    "weight_invalid": "⚠️ Cân nặng không hợp lệ. Vui lòng nhập số từ `30` đến `250` kg (ví dụ: `/weight 68.2`).",
+    "weight_updated": "✅ Đã cập nhật cân nặng mới: **{weight} kg** ({diff_text}). Đã tự động tính lại TDEE & calo mục tiêu!"
+  },
+  "lang": {
+    "choose": "🌐 Chọn ngôn ngữ hiển thị / Choose your language:",
+    "updated": "✅ Đã chuyển ngôn ngữ sang **Tiếng Việt**!"
+  },
+  "reminder": {
+    "message": "🔔 **Đến giờ tập luyện rồi!**\n\nHôm nay ({day_name}) bạn có buổi: **{session_name}**.\nDành 30–45 phút cho bản thân ngay nhé! 💪"
+  },
+  "help": {
+    "text": "🤖 **HƯỚNG DẪN SỬ DỤNG AI FITNESS COACH BOT**\n\n**Các lệnh chính:**\n• `/start` hoặc `/profile` — Tạo hoặc cập nhật hồ sơ, dụng cụ & giờ nhắc\n• `/today` — Xem & check-in lịch tập hôm nay, xem hướng dẫn, đếm giờ nghỉ, đổi bài\n• `/plan` — Xem toàn bộ lịch tập trong tuần\n• `/nutrition` — Xem BMI, TDEE, macro và thực đơn gợi ý\n• `/stats` — Xem streak, số buổi đã tập & tiến độ cân nặng\n• `/weight <kg>` — Cập nhật cân nặng (vd: `/weight 67.5`)\n• `/lang` — Đổi ngôn ngữ Tiếng Việt / English\n• `/help` — Hiển thị hướng dẫn này\n\n💬 Bạn cũng có thể **nhắn tin tự nhiên** (vd: \"hôm nay tập gì\", \"ăn gì trước khi tập\", \"đau cơ phải làm sao\") để được trợ lý hỗ trợ!"
+  },
+  "ai": {
+    "rule_today": "🏋️ Để xem và check-in buổi tập hôm nay, bạn hãy bấm /today nhé! Nếu muốn xem cả tuần, gõ /plan.",
+    "rule_nutrition": "🥗 Bạn có thể xem chi tiết TDEE, lượng đạm (protein) và thực đơn Việt Nam gợi ý qua lệnh /nutrition.",
+    "rule_soreness": "🧊 **Đau mỏi cơ (DOMS)** là bình thường sau buổi tập mới hoặc tăng tạ:\n• Ngủ đủ 7–8h và nạp đủ protein (~{protein_g}g/ngày).\n• Giãn cơ nhẹ, đi bộ, uống nhiều nước.\n• Nếu đau nhói ở khớp/gân, hãy nghỉ ngơi và giảm tải.",
+    "rule_fallback": "🤖 Tôi đã ghi nhận câu hỏi của bạn! Bạn có thể dùng nhanh các lệnh:\n• /today — Lịch tập hôm nay\n• /plan — Lịch tập cả tuần\n• /nutrition — Calo & thực đơn\n• /stats — Thống kê & cân nặng\n• /help — Xem tất cả lệnh"
+  },
+  "errors": {
+    "generic": "⚠️ Có lỗi xảy ra khi xử lý yêu cầu của bạn. Vui lòng thử lại sau ít phút."
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "language_name": "🇬🇧 English",
+  "buttons": {
+    "lang_vi": "🇻🇳 Tiếng Việt",
+    "lang_en": "🇬🇧 English",
+    "male": "👨 Male",
+    "female": "👩 Female",
+    "goal_bulk": "💪 Muscle Gain (Bulk)",
+    "goal_cut": "🔥 Fat Loss (Cut)",
+    "goal_maintain": "⚖️ Maintain & Fitness",
+    "env_home": "🏠 Home Workout",
+    "env_gym": "🏋️ Commercial Gym",
+    "eq_bodyweight": "Bodyweight Only",
+    "eq_backpack": "Backpack / Water Bottles",
+    "eq_dumbbells": "Dumbbells",
+    "eq_pullup_bar": "Pull-up Bar",
+    "eq_bands": "Resistance Bands",
+    "eq_bench": "Chair / Bench",
+    "done": "✅ Done",
+    "freq_3": "3 days / week",
+    "freq_4": "4 days / week",
+    "freq_5": "5 days / week",
+    "rem_0630": "⏰ 06:30",
+    "rem_1700": "⏰ 17:00",
+    "rem_1730": "⏰ 17:30",
+    "rem_1830": "⏰ 18:30",
+    "rem_custom": "⌨️ Custom Time (HH:MM)",
+    "rem_off": "🔕 Turn Off Reminders",
+    "complete_workout": "🏁 Complete Workout",
+    "guide": "📖 Exercise Guide",
+    "swap_menu": "🔄 Swap Exercise",
+    "timer_60": "⏱ Rest 60s",
+    "timer_90": "⏱ Rest 90s",
+    "timer_120": "⏱ Rest 120s",
+    "prev": "◀️ Prev",
+    "next": "Next ▶️",
+    "back_to_workout": "⬅️ Back to Workout",
+    "open_today": "🏋️ Open Today's Workout",
+    "cancel": "❌ Cancel"
+  },
+  "onboarding": {
+    "welcome": "👋 Welcome to **AI Fitness Coach Bot**!\nI will build a personalized workout & nutrition plan tailored to your body and equipment.\n\nFirst, please choose your language:",
+    "choose_gender": "Great! Please select your **gender**:",
+    "ask_age": "Enter your **age** (e.g., `24`, between 13 and 90):",
+    "invalid_age": "⚠️ Invalid age. Please enter a whole number between `13` and `90`.",
+    "ask_height": "Enter your **height in cm** (e.g., `175`, between 100 and 250):",
+    "invalid_height": "⚠️ Invalid height. Please enter a number between `100` and `250` (cm).",
+    "ask_weight": "Enter your current **weight in kg** (e.g., `70.5`, between 30 and 250):",
+    "invalid_weight": "⚠️ Invalid weight. Please enter a number between `30` and `250` (kg).",
+    "choose_goal": "🎯 What is your primary **fitness goal**?",
+    "choose_env": "📍 Where will you train?",
+    "choose_equipment": "🧰 Select **all equipment** you have at home (tap to toggle, then press **Done**):",
+    "equipment_required": "⚠️ Please select at least 1 option (e.g., Bodyweight Only).",
+    "choose_frequency": "📅 How many **days per week** can you train?",
+    "choose_reminder": "🔔 What time should I send your **daily workout reminder**? (Timezone: `{tz}`)",
+    "ask_custom_time": "⌨️ Enter your preferred time in 24h `HH:MM` format (e.g., `07:15` or `19:00`):",
+    "invalid_time": "⚠️ Invalid time format. Please use `HH:MM` (e.g., `06:45`, `18:30`).",
+    "cancelled": "Profile setup cancelled. Type /start or /profile anytime to begin again.",
+    "summary_title": "🎉 **Your Profile & Weekly Plan Are Ready!**",
+    "summary_body": "👤 **Profile:** {gender} | {age} yrs | {height} cm | {weight} kg\n📊 **BMI:** {bmi} ({bmi_status}) | **TDEE:** ~{tdee} kcal/day\n🎯 **Goal:** {goal} → **{target_kcal} kcal** | **{protein_g}g Protein**/day\n📍 **Location:** {env}\n🧰 **Equipment:** {equipment}\n📅 **Schedule:** {freq} days/week ({split_name})\n🔔 **Reminder:** {reminder}\n\nType /today to start today's session or /plan to view the full week!"
+  },
+  "labels": {
+    "gender_male": "Male",
+    "gender_female": "Female",
+    "goal_bulk": "Muscle Gain (Bulk)",
+    "goal_cut": "Fat Loss (Cut)",
+    "goal_maintain": "Maintain & Fitness",
+    "env_home": "Home",
+    "env_gym": "Gym",
+    "reminder_off": "Off",
+    "bmi_under": "Underweight",
+    "bmi_normal": "Normal",
+    "bmi_over": "Overweight",
+    "bmi_obese": "Obese",
+    "split_3": "Full Body (Mon - Wed - Fri)",
+    "split_4": "Upper / Lower (Mon - Tue - Thu - Fri)",
+    "split_5": "Push / Pull / Legs / Upper / Lower (Mon - Fri)",
+    "days": {
+      "0": "Monday",
+      "1": "Tuesday",
+      "2": "Wednesday",
+      "3": "Thursday",
+      "4": "Friday",
+      "5": "Saturday",
+      "6": "Sunday"
+    },
+    "muscles": {
+      "chest": "Chest",
+      "back": "Back",
+      "shoulders": "Shoulders",
+      "legs": "Legs",
+      "arms": "Arms",
+      "core": "Core"
+    }
+  },
+  "workout": {
+    "no_profile": "⚠️ You don't have a profile yet. Type /start to set it up in 30 seconds!",
+    "rest_day": "🌿 **Today ({day_name}) is a Recovery Day!**\n\nMuscles grow when you rest. Today's suggestions:\n• 20–30 min brisk walk\n• 10 min mobility & stretching (hips, shoulders, lower back)\n• Stay hydrated (2–2.5L water) and aim for 7–8 hours of sleep.\n\nType /plan for your weekly schedule or /nutrition for diet guidance.",
+    "today_header": "🏋️ **TODAY'S WORKOUT ({day_name})**\n📌 Session: **{session_name}**\n⏱ Suggested Rest: **{rest_sec}s**\n\nTap any exercise below to check it off:",
+    "exercise_line": "{status} {idx}. **{name}** — `{sets} sets x {reps}`",
+    "completed_banner": "\n\n🏆 **Awesome! You completed today's workout!**",
+    "already_completed": "✅ Today's workout has already been marked as completed!",
+    "marked_complete": "🎉 Congrats! Today's workout is logged. Keep your streak alive!",
+    "plan_header": "📅 **YOUR WEEKLY WORKOUT PLAN** ({split_name})\n",
+    "plan_day_header": "\n🔹 **{day_name} — {session_name}**",
+    "plan_rest_day": "🔹 **{day_name}** — 🌿 Rest & Recovery",
+    "guide_header": "📖 **EXERCISE GUIDE ({idx}/{total})**\n\n🏋️ **{name}**\n🎯 Muscle: {muscle} | Level: {difficulty}\n📊 Volume: `{sets} sets x {reps}` | Rest: `{rest}s`\n\n{instructions}",
+    "swap_choose": "🔄 Select an exercise you want to **swap** (same muscle group & equipment):",
+    "swap_success": "✅ Swapped **{old_name}** ➜ **{new_name}**!",
+    "swap_none": "ℹ️ No other alternative exercises match your current equipment for this muscle group.",
+    "timer_started": "⏱ Rest timer started for **{seconds} seconds**. Catch your breath—I'll ping you when time is up!",
+    "timer_done": "🔔 **REST OVER ({seconds}s)!** Time for your next set 💪"
+  },
+  "nutrition": {
+    "header": "🥗 **NUTRITION TARGETS & MEAL IDEAS**",
+    "metrics": "📊 **Body Metrics:**\n• BMI: **{bmi}** ({bmi_status})\n• BMR (Basal Metabolic Rate): **{bmr} kcal/day**\n• TDEE (Total Daily Expenditure): **{tdee} kcal/day**\n\n🎯 **Goal ({goal}):**\n• Daily Target: **{target_kcal} kcal/day**\n• Protein: **{protein_g}g** | Carbs: **{carbs_g}g** | Fat: **{fat_g}g**",
+    "menu_bulk": "\n\n🍽 **Sample Meal Plan (Muscle Gain):**\n• **Breakfast:** 3 scrambled eggs + 2 slices whole-grain toast + 1 banana + Greek yogurt\n• **Lunch:** 180g grilled chicken breast + 1.5 cups brown/jasmine rice + steamed broccoli & olive oil\n• **Pre-workout (45m):** Oatmeal with whey/milk or 1 banana with peanut butter\n• **Dinner:** 180g salmon or lean beef + roasted sweet potatoes + mixed green salad",
+    "menu_cut": "\n\n🥗 **Sample Meal Plan (Fat Loss):**\n• **Breakfast:** 2 boiled eggs + egg-white omelet with spinach + 1 slice sourdough\n• **Lunch:** 180g grilled chicken or turkey + big mixed greens bowl + 1/2 cup quinoa or rice\n• **Snack:** Low-fat Greek yogurt + berries or 15g almonds\n• **Dinner:** 160g white fish/shrimp/tofu + roasted zucchini, asparagus & cauliflower",
+    "menu_maintain": "\n\n🍱 **Sample Meal Plan (Maintenance):**\n• **Breakfast:** Overnight oats with chia seeds, milk & berries + 2 boiled eggs\n• **Lunch:** 150g lean meat or fish + 1 cup rice/pasta + sautéed vegetables\n• **Snack:** 1 apple + handful of walnuts or a protein shake\n• **Dinner:** 150g salmon/tofu/chicken + baked potatoes + side salad"
+  },
+  "stats": {
+    "header": "📈 **WORKOUT & WEIGHT STATS**",
+    "body": "🔥 **Current Streak:** {streak} day(s)\n📅 **This Week:** {week_count} session(s)\n🗓 **This Month:** {month_count} session(s)\n🏆 **All Time:** {total_count} session(s)\n\n⚖️ **Current Weight:** {current_weight} kg\n📉 **Latest Change:** {weight_diff}",
+    "no_weight_diff": "No previous weight entry to compare yet",
+    "weight_usage": "⚠️ Usage: `/weight <kg>` (e.g., `/weight 70.5`).",
+    "weight_invalid": "⚠️ Invalid weight. Please enter a number between `30` and `250` kg (e.g., `/weight 70.5`).",
+    "weight_updated": "✅ Weight updated to **{weight} kg** ({diff_text}). TDEE & calorie targets recalculated!"
+  },
+  "lang": {
+    "choose": "🌐 Chọn ngôn ngữ hiển thị / Choose your language:",
+    "updated": "✅ Language switched to **English**!"
+  },
+  "reminder": {
+    "message": "🔔 **It's Workout Time!**\n\nToday ({day_name}) you have: **{session_name}**.\nTake 30–45 minutes for yourself and crush it! 💪"
+  },
+  "help": {
+    "text": "🤖 **AI FITNESS COACH BOT — HELP**\n\n**Main Commands:**\n• `/start` or `/profile` — Create or update profile, equipment & reminder\n• `/today` — View & check off today's workout, guides, rest timer, swap\n• `/plan` — View your full weekly workout plan\n• `/nutrition` — View BMI, TDEE, macros & meal ideas\n• `/stats` — View streak, completed sessions & weight progress\n• `/weight <kg>` — Log a new weight (e.g. `/weight 70.5`)\n• `/lang` — Switch language (Tiếng Việt / English)\n• `/help` — Show this help message\n\n💬 You can also **send natural messages** (e.g., \"what's today's workout\", \"what should I eat\", \"muscle soreness\") for instant coaching!"
+  },
+  "ai": {
+    "rule_today": "🏋️ Use /today to view and check off today's session, or /plan to see your full week!",
+    "rule_nutrition": "🥗 Use /nutrition to check your TDEE, protein target, and tailored meal ideas.",
+    "rule_soreness": "🧊 **Muscle soreness (DOMS)** is normal after new or intense training:\n• Prioritize 7–8h sleep and hit your protein target (~{protein_g}g/day).\n• Do light walking, mobility work, and stay hydrated.\n• If you feel sharp joint or tendon pain, rest and reduce load.",
+    "rule_fallback": "🤖 Got your message! Here are quick commands you can use:\n• /today — Today's workout\n• /plan — Full weekly plan\n• /nutrition — Calories & meal ideas\n• /stats — Streak & weight stats\n• /help — All commands"
+  },
+  "errors": {
+    "generic": "⚠️ Something went wrong while processing your request. Please try again shortly."
+  }
+}

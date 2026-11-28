@@ -1,0 +1,662 @@
+[
+  {
+    "id": "push_up",
+    "muscle_group": "chest",
+    "environment": "both",
+    "required_equipment": ["bodyweight"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Hít đất (Push-Up)",
+      "en": "Standard Push-Up"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Chống hai tay rộng hơn vai một chút, thân người tạo thành đường thẳng từ đầu đến gót chân, siết chặt bụng và mông.\n• Thực hiện: Hít vào, hạ ngực xuống gần chạm sàn (khuỷu tay khép góc ~45° so với thân, không xòe ngang 90°). Thở ra, đẩy mạnh người lên vị trí ban đầu.\n• Lỗi cần tránh: Võng lưng dưới hoặc nhô mông quá cao.",
+      "en": "• Setup: Place hands slightly wider than shoulder-width, form a straight line from head to heels, brace core and glutes.\n• Execution: Inhale and lower chest near the floor (elbows tucked ~45° to torso). Exhale and press back up.\n• Avoid: Sagging lower back or flaring elbows to 90°."
+    }
+  },
+  {
+    "id": "incline_push_up",
+    "muscle_group": "chest",
+    "environment": "home",
+    "required_equipment": ["bench"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Hít đất tay đặt trên ghế (Incline Push-Up)",
+      "en": "Incline Push-Up (Chair/Bench)"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đặt hai tay lên mép ghế/bàn chắc chắn, chân duỗi thẳng ra sau, giữ lưng thẳng.\n• Thực hiện: Hít vào, hạ ngực về phía mép ghế. Thở ra, đẩy thẳng tay lên.\n• Lỗi cần tránh: Ghế bị trượt; hãy kê ghế sát tường để đảm bảo an toàn.",
+      "en": "• Setup: Place hands on a sturdy bench or chair edge, feet extended back, spine neutral.\n• Execution: Inhale and lower chest toward the edge. Exhale and press back up.\n• Avoid: Unstable chair sliding; brace it against a wall."
+    }
+  },
+  {
+    "id": "decline_push_up",
+    "muscle_group": "chest",
+    "environment": "home",
+    "required_equipment": ["bench"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Hít đất chân kê cao (Decline Push-Up)",
+      "en": "Decline Push-Up"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đặt mũi chân lên ghế, hai tay chống sàn rộng hơn vai, siết chặt core.\n• Thực hiện: Hít vào, hạ ngực trên xuống sát sàn. Thở ra, đẩy lên dứt khoát.\n• Lỗi cần tránh: Đẩy hông lên cao làm giảm áp lực vào ngực trên.",
+      "en": "• Setup: Elevate feet on a chair or bench, hands slightly wider than shoulders, core tight.\n• Execution: Inhale and lower upper chest toward the floor. Exhale and press up.\n• Avoid: Piking hips upward or dropping the head."
+    }
+  },
+  {
+    "id": "backpack_push_up",
+    "muscle_group": "chest",
+    "environment": "home",
+    "required_equipment": ["backpack"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Hít đất đeo balo tạ (Weighted Backpack Push-Up)",
+      "en": "Weighted Backpack Push-Up"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đeo balo chứa sách/chai nước vừa sức, thắt chặt dây đeo để balo ôm sát lưng trên.\n• Thực hiện: Hít vào hạ ngực chậm 2 giây, thở ra đẩy mạnh lên.\n• Lỗi cần tránh: Balo lỏng trượt về phía cổ khi hạ người.",
+      "en": "• Setup: Wear a snug backpack loaded with books or water bottles, straps tightened high on your back.\n• Execution: Inhale for a 2-second descent, exhale and press explosively.\n• Avoid: Loose straps letting weight shift onto your neck."
+    }
+  },
+  {
+    "id": "db_floor_press",
+    "muscle_group": "chest",
+    "environment": "both",
+    "required_equipment": ["dumbbells"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Đẩy ngực tạ đơn trên sàn (Dumbbell Floor Press)",
+      "en": "Dumbbell Floor Press"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Nằm ngửa trên sàn, co gối, hai tay cầm tạ đơn, cánh tay trên chạm nhẹ sàn ở góc 45°.\n• Thực hiện: Thở ra, đẩy tạ thẳng lên trên ngực. Hít vào, hạ chậm đến khi bắp tay sau chạm nhẹ sàn.\n• Lỗi cần tránh: Đập mạnh khuỷu tay xuống sàn.",
+      "en": "• Setup: Lie flat on the floor with knees bent, upper arms resting at ~45° to torso.\n• Execution: Exhale and press dumbbells straight up over chest. Inhale and lower until triceps lightly touch the floor.\n• Avoid: Bouncing elbows off the floor."
+    }
+  },
+  {
+    "id": "db_bench_press",
+    "muscle_group": "chest",
+    "environment": "both",
+    "required_equipment": ["dumbbells", "bench"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Đẩy ngực tạ đơn trên ghế (Dumbbell Bench Press)",
+      "en": "Dumbbell Bench Press"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Nằm trên ghế băng, chân đặt vững trên sàn, ưỡn nhẹ ngực, ép bả vai xuống.\n• Thực hiện: Hít vào, hạ tạ ngang ngực giữa. Thở ra, đẩy tạ lên gần chạm nhau.\n• Lỗi cần tránh: Xòe khuỷu tay quá ngang vai hoặc nhấc mông khỏi ghế.",
+      "en": "• Setup: Lie on a flat bench, feet planted, shoulder blades retracted and depressed.\n• Execution: Inhale and lower dumbbells to mid-chest level. Exhale and press up smoothly.\n• Avoid: Flaring elbows wide or lifting glutes off the bench."
+    }
+  },
+  {
+    "id": "band_chest_press",
+    "muscle_group": "chest",
+    "environment": "home",
+    "required_equipment": ["bands"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Đẩy ngực với dây kháng lực (Band Chest Press)",
+      "en": "Resistance Band Chest Press"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Vòng dây kháng lực qua lưng trên, mỗi tay nắm một đầu dây, đứng chân trước chân sau.\n• Thực hiện: Thở ra, đẩy hai tay thẳng ra trước ngang ngực. Hít vào, thu tay về có kiểm soát.\n• Lỗi cần tránh: Nhún vai lên gần tai khi đẩy.",
+      "en": "• Setup: Loop the band behind your upper back, hold each end at chest height in a staggered stance.\n• Execution: Exhale and press hands forward until arms extend. Inhale and return slowly.\n• Avoid: Shrugging shoulders toward your ears."
+    }
+  },
+  {
+    "id": "barbell_bench_press",
+    "muscle_group": "chest",
+    "environment": "gym",
+    "required_equipment": ["gym_barbell"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Đẩy ngực tạ đòn (Barbell Bench Press)",
+      "en": "Barbell Bench Press"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Nằm trên ghế, mắt thẳng dưới thanh đòn, nắm tạ rộng hơn vai, ép chặt bả vai.\n• Thực hiện: Hít vào, hạ thanh đòn chạm nhẹ ngực dưới. Thở ra, đẩy thẳng lên.\n• Lỗi cần tránh: Nảy thanh đòn khỏi ngực hoặc cổ tay bị bẻ ngửa.",
+      "en": "• Setup: Lie with eyes under the bar, grip slightly wider than shoulders, retract shoulder blades.\n• Execution: Inhale and lower the bar to lower chest. Exhale and press up strongly.\n• Avoid: Bouncing the bar off your chest or bending wrists backward."
+    }
+  },
+  {
+    "id": "cable_chest_fly",
+    "muscle_group": "chest",
+    "environment": "gym",
+    "required_equipment": ["gym_cable"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Ép ngực máy kéo cáp (Cable Chest Fly)",
+      "en": "Cable Chest Fly"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đứng giữa hai trụ cáp đặt ngang vai, bước một chân lên trước giữ thăng bằng, khuỷu tay hơi cong.\n• Thực hiện: Thở ra, kéo hai tay vòng cung khép trước ngực. Hít vào, mở tay từ từ.\n• Lỗi cần tránh: Duỗi thẳng khóa khớp khuỷu tay hoặc dùng đà lưng.",
+      "en": "• Setup: Stand between cable pulleys at shoulder height, staggered stance, slight bend in elbows.\n• Execution: Exhale and bring hands together in a wide arc. Inhale and open slowly.\n• Avoid: Locking elbows or swinging your torso."
+    }
+  },
+  {
+    "id": "superman_hold",
+    "muscle_group": "back",
+    "environment": "both",
+    "required_equipment": ["bodyweight"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Nâng người kiểu Superman (Superman Back Extension)",
+      "en": "Superman Back Extension"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Nằm sấp trên thảm, hai tay duỗi thẳng qua đầu, chân duỗi thẳng.\n• Thực hiện: Thở ra, siết lưng dưới và mông để nâng ngực, tay và chân lên khỏi sàn 1–2 giây. Hít vào hạ xuống.\n• Lỗi cần tránh: Ngửa cổ quá mức gây căng đốt sống cổ.",
+      "en": "• Setup: Lie face down on a mat with arms extended overhead and legs straight.\n• Execution: Exhale, squeeze lower back and glutes to lift chest, arms, and legs for 1–2s. Inhale and lower.\n• Avoid: Cranking the neck upward; keep gaze toward the floor."
+    }
+  },
+  {
+    "id": "prone_y_t_w",
+    "muscle_group": "back",
+    "environment": "both",
+    "required_equipment": ["bodyweight"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Kéo lưng trên nằm sấp chữ Y-T-W (Prone Y-T-W Raises)",
+      "en": "Prone Y-T-W Raises"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Nằm sấp trên sàn, trán hướng xuống thảm.\n• Thực hiện: Nâng tay tạo hình chữ Y, rồi T, rồi W bằng cách ép chặt hai bả vai vào nhau; thở ra khi nâng.\n• Lỗi cần tránh: Nhấc ngực quá cao bằng lưng dưới thay vì dùng lưng trên.",
+      "en": "• Setup: Lie prone on the floor with forehead just off the mat.\n• Execution: Lift arms into Y, T, and W shapes by squeezing shoulder blades together; exhale on each lift.\n• Avoid: Overarching the lower back."
+    }
+  },
+  {
+    "id": "backpack_row",
+    "muscle_group": "back",
+    "environment": "home",
+    "required_equipment": ["backpack"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Chèo lưng với balo (Bent-Over Backpack Row)",
+      "en": "Bent-Over Backpack Row"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Cầm chắc quai balo bằng hai tay, gập hông 45°, giữ lưng phẳng tự nhiên.\n• Thực hiện: Thở ra, kéo balo sát về phía bụng dưới bằng cách ép bả vai. Hít vào hạ chậm.\n• Lỗi cần tránh: Gù lưng dưới khi kéo nặng.",
+      "en": "• Setup: Hold backpack straps or handle firmly, hinge hips to 45° with a flat back.\n• Execution: Exhale and pull backpack toward lower ribs by squeezing shoulder blades. Inhale and lower.\n• Avoid: Rounding the lower back."
+    }
+  },
+  {
+    "id": "pull_up",
+    "muscle_group": "back",
+    "environment": "both",
+    "required_equipment": ["pullup_bar"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Hít xà đơn (Pull-Up / Chin-Up)",
+      "en": "Pull-Up"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Nắm xà rộng hơn vai một chút (lòng bàn tay hướng ra trước), treo người thả lỏng vai nhẹ.\n• Thực hiện: Thở ra, kéo ngực hướng lên thanh xà đến khi cằm qua xà. Hít vào hạ xuống có kiểm soát.\n• Lỗi cần tránh: Đá chân văng người lấy đà.",
+      "en": "• Setup: Grip bar slightly wider than shoulder-width, palms facing away, hang with active shoulders.\n• Execution: Exhale and pull chest toward the bar until chin clears it. Inhale and lower under control.\n• Avoid: Kipping or swinging legs."
+    }
+  },
+  {
+    "id": "db_bent_over_row",
+    "muscle_group": "back",
+    "environment": "both",
+    "required_equipment": ["dumbbells"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Chèo lưng tạ đơn (Dumbbell Bent-Over Row)",
+      "en": "Dumbbell Bent-Over Row"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Mỗi tay cầm 1 tạ đơn, gập hông ~45°, gối hơi chùng, lưng thẳng.\n• Thực hiện: Thở ra, kéo tạ dọc theo thân về phía hông, giữ 1 giây ở đỉnh. Hít vào hạ xuống.\n• Lỗi cần tránh: Giật thân người lên xuống để kéo tạ.",
+      "en": "• Setup: Hold a dumbbell in each hand, hinge at hips ~45°, knees soft, back flat.\n• Execution: Exhale and row dumbbells toward your hips, pause 1s. Inhale and lower.\n• Avoid: Using torso momentum to swing the weights."
+    }
+  },
+  {
+    "id": "band_seated_row",
+    "muscle_group": "back",
+    "environment": "home",
+    "required_equipment": ["bands"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Kéo lưng ngồi với dây kháng lực (Seated Band Row)",
+      "en": "Seated Resistance Band Row"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Ngồi thẳng lưng trên sàn, móc dây qua lòng bàn chân, hai tay nắm hai đầu dây.\n• Thực hiện: Thở ra, kéo khuỷu tay ra sau sát hông, ép bả vai. Hít vào duỗi tay về.\n• Lỗi cần tránh: Còng lưng hoặc rụt cổ khi kéo.",
+      "en": "• Setup: Sit tall with legs extended, loop band around feet, hold ends firmly.\n• Execution: Exhale and pull elbows back beside your waist, squeezing shoulder blades. Inhale and return.\n• Avoid: Slouching or shrugging shoulders."
+    }
+  },
+  {
+    "id": "lat_pulldown",
+    "muscle_group": "back",
+    "environment": "gym",
+    "required_equipment": ["gym_cable"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Kéo xô máy cáp (Lat Pulldown)",
+      "en": "Lat Pulldown"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Ngồi cố định đùi dưới đệm, nắm thanh xà rộng hơn vai, hơi ngả người ra sau 10–15°.\n• Thực hiện: Thở ra, kéo thanh xà xuống ngang ngực trên. Hít vào trả tạ chậm.\n• Lỗi cần tránh: Ngả người quá sâu ra sau hoặc kéo bằng lực cổ tay.",
+      "en": "• Setup: Lock thighs under pads, grip bar wider than shoulders, lean back slightly (10–15°).\n• Execution: Exhale and pull bar to upper chest. Inhale and control the ascent.\n• Avoid: Leaning way back or curling wrists."
+    }
+  },
+  {
+    "id": "seated_cable_row",
+    "muscle_group": "back",
+    "environment": "gym",
+    "required_equipment": ["gym_cable"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Kéo cáp ngồi (Seated Cable Row)",
+      "en": "Seated Cable Row"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Ngồi thẳng lưng, chân đặt lên bàn đạp, gối hơi chùng.\n• Thực hiện: Thở ra, kéo tay cầm về phía rốn, giữ ngực mở. Hít vào duỗi thẳng tay.\n• Lỗi cần tránh: Đung đưa thân người quá nhiều về trước và sau.",
+      "en": "• Setup: Sit upright, feet braced on platform, knees slightly bent.\n• Execution: Exhale and pull handle toward navel while keeping chest proud. Inhale and extend arms.\n• Avoid: Excessive rocking forward and backward."
+    }
+  },
+  {
+    "id": "pike_push_up",
+    "muscle_group": "shoulders",
+    "environment": "both",
+    "required_equipment": ["bodyweight"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Hít đất chữ V cho vai (Pike Push-Up)",
+      "en": "Pike Push-Up"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Chống tay và chân tạo hình chữ V ngược (hông đẩy cao), đầu nằm giữa hai tay.\n• Thực hiện: Hít vào, gập khuỷu tay hạ đỉnh đầu hướng về phía trước bàn tay. Thở ra đẩy lên.\n• Lỗi cần tránh: Khuỷu tay xòe ngang quá rộng.",
+      "en": "• Setup: Start in an inverted V (downward dog) position with hips high.\n• Execution: Inhale and lower the crown of your head slightly forward of your hands. Exhale and press up.\n• Avoid: Flaring elbows wide."
+    }
+  },
+  {
+    "id": "db_shoulder_press",
+    "muscle_group": "shoulders",
+    "environment": "both",
+    "required_equipment": ["dumbbells"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Đẩy vai tạ đơn (Dumbbell Shoulder Press)",
+      "en": "Dumbbell Shoulder Press"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đứng hoặc ngồi thẳng lưng, cầm tạ đơn ngang tai, lòng bàn tay hướng ra trước.\n• Thực hiện: Thở ra, đẩy tạ thẳng lên qua đầu. Hít vào, hạ chậm về ngang tai.\n• Lỗi cần tránh: Ưỡn võng lưng dưới khi đẩy nặng.",
+      "en": "• Setup: Stand or sit tall, hold dumbbells at ear height with palms forward.\n• Execution: Exhale and press weights overhead. Inhale and lower under control.\n• Avoid: Overarching the lower back."
+    }
+  },
+  {
+    "id": "db_lateral_raise",
+    "muscle_group": "shoulders",
+    "environment": "both",
+    "required_equipment": ["dumbbells"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Dang vai ngang tạ đơn (Dumbbell Lateral Raise)",
+      "en": "Dumbbell Lateral Raise"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đứng thẳng, hai tay cầm tạ đơn nhẹ buông dọc thân, khuỷu tay hơi cong.\n• Thực hiện: Thở ra, nâng hai tay sang ngang đến tầm vai. Hít vào hạ chậm.\n• Lỗi cần tránh: Nhún cầu vai hoặc vung người lấy đà.",
+      "en": "• Setup: Stand tall with light dumbbells at your sides, slight bend in elbows.\n• Execution: Exhale and raise arms out to the sides until shoulder height. Inhale and lower slowly.\n• Avoid: Shrugging traps or swinging torso."
+    }
+  },
+  {
+    "id": "band_overhead_press",
+    "muscle_group": "shoulders",
+    "environment": "home",
+    "required_equipment": ["bands"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Đẩy vai với dây kháng lực (Band Overhead Press)",
+      "en": "Band Overhead Shoulder Press"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Giẫm hai chân lên giữa dây kháng lực, tay nắm hai đầu dây ngang vai.\n• Thực hiện: Thở ra, đẩy thẳng hai tay qua đầu. Hít vào hạ về ngang vai.\n• Lỗi cần tránh: Khóa cứng khớp gối hoặc ngả lưng ra sau.",
+      "en": "• Setup: Stand on the center of the band, hold ends at shoulder height.\n• Execution: Exhale and press hands straight overhead. Inhale and return to shoulders.\n• Avoid: Locking knees or leaning back."
+    }
+  },
+  {
+    "id": "backpack_overhead_press",
+    "muscle_group": "shoulders",
+    "environment": "home",
+    "required_equipment": ["backpack"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Đẩy vai với balo (Backpack Overhead Press)",
+      "en": "Backpack Overhead Press"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Cầm hai bên thân balo ngang ngực trên, siết chặt bụng.\n• Thực hiện: Thở ra, đẩy balo thẳng lên qua đầu. Hít vào hạ xuống có kiểm soát.\n• Lỗi cần tránh: Đẩy người ngả ra sau để bù lực.",
+      "en": "• Setup: Hold sides of a loaded backpack at upper-chest height, core braced.\n• Execution: Exhale and press the backpack overhead. Inhale and lower slowly.\n• Avoid: Leaning backward."
+    }
+  },
+  {
+    "id": "cable_face_pull",
+    "muscle_group": "shoulders",
+    "environment": "gym",
+    "required_equipment": ["gym_cable"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Kéo cáp vai sau (Cable Face Pull)",
+      "en": "Cable Face Pull"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Gắn dây thừng ở mức ngang mặt, cầm hai đầu dây bằng tay ngửa.\n• Thực hiện: Thở ra, kéo dây về phía trán đồng thời xoay hai tay mở sang hai bên. Hít vào trả về.\n• Lỗi cần tránh: Kéo quá nặng làm vai trước gồng thay vì vai sau.",
+      "en": "• Setup: Set rope attachment at face height, grip with thumbs pointing back.\n• Execution: Exhale and pull rope toward your forehead while externally rotating shoulders. Inhale and return.\n• Avoid: Using excessive weight and losing rear-delt tension."
+    }
+  },
+  {
+    "id": "bodyweight_squat",
+    "muscle_group": "legs",
+    "environment": "both",
+    "required_equipment": ["bodyweight"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Squat trọng lượng cơ thể (Bodyweight Squat)",
+      "en": "Bodyweight Squat"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Chân rộng bằng vai, mũi chân xoay nhẹ ra ngoài 15°, lưng thẳng.\n• Thực hiện: Hít vào, đẩy hông ra sau và hạ người xuống đến khi đùi song song sàn. Thở ra, đạp gót đứng lên.\n• Lỗi cần tránh: Gối đổ vào trong hoặc nhón gót.",
+      "en": "• Setup: Feet shoulder-width apart, toes turned out ~15°, chest up.\n• Execution: Inhale, sit hips back and down until thighs are parallel to the floor. Exhale and drive through heels.\n• Avoid: Knees caving inward or heels lifting."
+    }
+  },
+  {
+    "id": "reverse_lunge",
+    "muscle_group": "legs",
+    "environment": "both",
+    "required_equipment": ["bodyweight"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Chùng chân lùi sau (Reverse Lunge)",
+      "en": "Reverse Lunge"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đứng thẳng, hai tay chống hông hoặc chắp trước ngực.\n• Thực hiện: Hít vào, bước một chân ra sau và hạ gối sau gần chạm sàn (hai gối tạo góc 90°). Thở ra đạp chân trước đứng lên.\n• Lỗi cần tránh: Bước quá hẹp gây mất thăng bằng.",
+      "en": "• Setup: Stand tall with hands on hips or clasped in front.\n• Execution: Inhale, step one foot back and lower until both knees form 90° angles. Exhale and push back up.\n• Avoid: Narrow stance causing balance loss."
+    }
+  },
+  {
+    "id": "glute_bridge",
+    "muscle_group": "legs",
+    "environment": "both",
+    "required_equipment": ["bodyweight"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Nâng hông (Glute Bridge)",
+      "en": "Glute Bridge"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Nằm ngửa, co gối, bàn chân đặt rộng bằng hông cách mông một gang tay.\n• Thực hiện: Thở ra, đạp gót và siết mông nâng hông lên thẳng hàng với vai và gối, giữ 1 giây. Hít vào hạ xuống.\n• Lỗi cần tránh: Đẩy quá cao bằng lưng dưới.",
+      "en": "• Setup: Lie on your back, knees bent, feet hip-width apart.\n• Execution: Exhale, drive through heels and squeeze glutes to lift hips in line with shoulders and knees; pause 1s. Inhale and lower.\n• Avoid: Hyperextending the lower back."
+    }
+  },
+  {
+    "id": "bulgarian_split_squat",
+    "muscle_group": "legs",
+    "environment": "both",
+    "required_equipment": ["bench"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Squat 1 chân kê ghế (Bulgarian Split Squat)",
+      "en": "Bulgarian Split Squat"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đứng quay lưng với ghế, đặt mu bàn chân sau lên ghế, chân trước bước đủ xa.\n• Thực hiện: Hít vào, hạ gối sau xuống thẳng đứng. Thở ra đạp gót chân trước đứng lên.\n• Lỗi cần tránh: Đứng quá gần ghế làm gối trước vượt quá mũi chân quá nhiều.",
+      "en": "• Setup: Stand facing away from a bench, place rear foot on bench, front foot well forward.\n• Execution: Inhale and lower rear knee straight down. Exhale and press through front heel.\n• Avoid: Standing too close to the bench."
+    }
+  },
+  {
+    "id": "backpack_goblet_squat",
+    "muscle_group": "legs",
+    "environment": "home",
+    "required_equipment": ["backpack"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Squat ôm balo trước ngực (Backpack Goblet Squat)",
+      "en": "Backpack Goblet Squat"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Ôm chặt balo trước ngực, chân rộng bằng vai.\n• Thực hiện: Hít vào, hạ mông xuống sâu, giữ khuỷu tay hướng xuống. Thở ra đứng thẳng lên.\n• Lỗi cần tránh: Gù lưng do balo kéo người về trước.",
+      "en": "• Setup: Hug a loaded backpack tightly against your chest, feet shoulder-width.\n• Execution: Inhale and squat down deep while keeping chest upright. Exhale and stand.\n• Avoid: Letting the load round your upper back."
+    }
+  },
+  {
+    "id": "db_goblet_squat",
+    "muscle_group": "legs",
+    "environment": "both",
+    "required_equipment": ["dumbbells"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Goblet Squat với tạ đơn (Dumbbell Goblet Squat)",
+      "en": "Dumbbell Goblet Squat"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Hai tay đỡ một đầu tạ đơn sát trước ngực, chân rộng hơn vai nhẹ.\n• Thực hiện: Hít vào, hạ hông xuống sâu, giữ lưng thẳng. Thở ra đạp mạnh gót chân lên.\n• Lỗi cần tránh: Nhón gót hoặc gù lưng dưới.",
+      "en": "• Setup: Hold one dumbbell vertically at chest height, feet slightly wider than shoulders.\n• Execution: Inhale and squat down with torso upright. Exhale and drive up through heels.\n• Avoid: Heels lifting or lower back rounding."
+    }
+  },
+  {
+    "id": "db_romanian_deadlift",
+    "muscle_group": "legs",
+    "environment": "both",
+    "required_equipment": ["dumbbells"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Romanian Deadlift tạ đơn (Dumbbell RDL)",
+      "en": "Dumbbell Romanian Deadlift"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đứng thẳng, cầm 2 tạ đơn trước đùi, gối hơi chùng cố định.\n• Thực hiện: Hít vào, đẩy hông ra sau và trượt tạ sát ống chân đến giữa bắp chân. Thở ra siết mông-đùi sau đứng thẳng.\n• Lỗi cần tránh: Cong lưng dưới hoặc hạ tạ quá xa khỏi chân.",
+      "en": "• Setup: Stand holding dumbbells in front of thighs with a soft knee bend.\n• Execution: Inhale, push hips back while keeping weights close to shins until mid-shin. Exhale and squeeze glutes to stand.\n• Avoid: Rounding the spine or letting weights drift forward."
+    }
+  },
+  {
+    "id": "barbell_squat",
+    "muscle_group": "legs",
+    "environment": "gym",
+    "required_equipment": ["gym_barbell"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Squat tạ đòn (Barbell Back Squat)",
+      "en": "Barbell Back Squat"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đặt thanh đòn lên cơ cầu vai trên (không đặt lên đốt sống cổ), chân rộng bằng vai, hít sâu gồng bụng.\n• Thực hiện: Hạ hông xuống đến khi đùi song song sàn hoặc sâu hơn. Thở ra đạp mạnh đứng lên.\n• Lỗi cần tránh: Gối chụm vào trong khi lên tạ.",
+      "en": "• Setup: Rest barbell across upper traps (not neck), feet shoulder-width, brace core deeply.\n• Execution: Inhale and squat until thighs are at least parallel. Exhale and drive up.\n• Avoid: Knee valgus (caving inward)."
+    }
+  },
+  {
+    "id": "leg_press",
+    "muscle_group": "legs",
+    "environment": "gym",
+    "required_equipment": ["gym_machine"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Đạp chân máy (Leg Press Machine)",
+      "en": "Leg Press Machine"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Lưng và mông áp sát ghế, hai bàn chân đặt giữa bàn đạp rộng bằng vai.\n• Thực hiện: Hít vào, hạ bàn đạp xuống đến khi gối gập ~90°. Thở ra đạp lên nhưng KHÔNG khóa cứng khớp gối.\n• Lỗi cần tránh: Nhấc mông khỏi ghế ở điểm thấp nhất.",
+      "en": "• Setup: Keep back and glutes pressed flat against the pad, feet shoulder-width on platform.\n• Execution: Inhale and lower platform until knees reach ~90°. Exhale and press without locking knees.\n• Avoid: Lower back/glutes curling off the seat."
+    }
+  },
+  {
+    "id": "bench_tricep_dip",
+    "muscle_group": "arms",
+    "environment": "both",
+    "required_equipment": ["bench"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Chống tay sau trên ghế (Bench Tricep Dip)",
+      "en": "Bench Tricep Dip"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Ngồi mép ghế, hai tay đặt sát hông, bước chân ra trước.\n• Thực hiện: Hít vào, hạ hông xuống sát ghế đến khi khuỷu tay gập 90°. Thở ra đẩy thẳng tay lên.\n• Lỗi cần tránh: Đưa người quá xa ghế gây áp lực lên khớp vai.",
+      "en": "• Setup: Grip bench edge beside hips, walk feet forward.\n• Execution: Inhale and lower hips until elbows hit 90°. Exhale and press back up.\n• Avoid: Drifting too far from the bench."
+    }
+  },
+  {
+    "id": "diamond_push_up",
+    "muscle_group": "arms",
+    "environment": "both",
+    "required_equipment": ["bodyweight"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Hít đất tay kim cương (Diamond Push-Up)",
+      "en": "Diamond Push-Up"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Chống hai tay sát nhau tạo hình tam giác dưới ngực, thân người thẳng.\n• Thực hiện: Hít vào, hạ ngực chạm nhẹ mu bàn tay, khuỷu tay khép sát thân. Thở ra đẩy lên.\n• Lỗi cần tránh: Xòe khuỷu tay ra hai bên.",
+      "en": "• Setup: Place hands close together forming a diamond under your chest, body straight.\n• Execution: Inhale and lower chest toward hands with elbows tucked. Exhale and press up.\n• Avoid: Flaring elbows out."
+    }
+  },
+  {
+    "id": "backpack_bicep_curl",
+    "muscle_group": "arms",
+    "environment": "home",
+    "required_equipment": ["backpack"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Cuốn tay trước với balo (Backpack Bicep Curl)",
+      "en": "Backpack Bicep Curl"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đứng thẳng, hai tay cầm quai balo, khuỷu tay ép sát hai bên sườn.\n• Thực hiện: Thở ra, gập khuỷu tay cuốn balo lên ngang ngực. Hít vào hạ chậm.\n• Lỗi cần tránh: Đưa khuỷu tay ra trước hoặc ngả lưng văng tạ.",
+      "en": "• Setup: Stand tall holding backpack straps, elbows pinned to your sides.\n• Execution: Exhale and curl backpack up toward chest. Inhale and lower slowly.\n• Avoid: Swinging body or drifting elbows forward."
+    }
+  },
+  {
+    "id": "db_bicep_curl",
+    "muscle_group": "arms",
+    "environment": "both",
+    "required_equipment": ["dumbbells"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Cuốn tay trước tạ đơn (Dumbbell Bicep Curl)",
+      "en": "Dumbbell Bicep Curl"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Đứng thẳng, cầm tạ đơn buông dọc thân, khuỷu tay cố định sát sườn.\n• Thực hiện: Thở ra, cuốn tạ lên siết bắp tay trước. Hít vào hạ chậm 2 giây.\n• Lỗi cần tránh: Đung đưa thân người để lấy đà.",
+      "en": "• Setup: Stand tall with dumbbells at sides, elbows tucked.\n• Execution: Exhale and curl weights up, squeezing biceps. Inhale for a 2-second descent.\n• Avoid: Swinging torso."
+    }
+  },
+  {
+    "id": "db_overhead_tricep",
+    "muscle_group": "arms",
+    "environment": "both",
+    "required_equipment": ["dumbbells"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Duỗi tay sau qua đầu tạ đơn (Overhead Tricep Extension)",
+      "en": "Dumbbell Overhead Tricep Extension"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Hai tay giữ 1 tạ đơn đưa thẳng qua đầu, khuỷu tay hướng về trước.\n• Thực hiện: Hít vào, gập khuỷu tay hạ tạ ra sau gáy. Thở ra duỗi thẳng tay lên.\n• Lỗi cần tránh: Khuỷu tay mở rộng sang hai bên.",
+      "en": "• Setup: Hold one dumbbell overhead with both hands, elbows pointing forward.\n• Execution: Inhale and lower weight behind your head. Exhale and extend arms.\n• Avoid: Flaring elbows outward."
+    }
+  },
+  {
+    "id": "band_bicep_curl",
+    "muscle_group": "arms",
+    "environment": "home",
+    "required_equipment": ["bands"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Cuốn tay trước dây kháng lực (Band Bicep Curl)",
+      "en": "Resistance Band Bicep Curl"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Giẫm hai chân lên dây, tay nắm hai đầu dây, khuỷu tay sát sườn.\n• Thực hiện: Thở ra, kéo tay lên ngang vai. Hít vào hạ xuống có kiểm soát.\n• Lỗi cần tránh: Cổ tay bị bẻ gập quá mức.",
+      "en": "• Setup: Stand on the band, hold ends with palms up and elbows tucked.\n• Execution: Exhale and curl hands toward shoulders. Inhale and lower smoothly.\n• Avoid: Bending wrists excessively."
+    }
+  },
+  {
+    "id": "cable_tricep_pushdown",
+    "muscle_group": "arms",
+    "environment": "gym",
+    "required_equipment": ["gym_cable"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Đẩy cáp tay sau (Cable Tricep Pushdown)",
+      "en": "Cable Tricep Pushdown"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Gắn thanh thẳng hoặc dây thừng ở mức cao, khuỷu tay ép sát sườn.\n• Thực hiện: Thở ra, đẩy thẳng tay xuống dưới. Hít vào đưa cẳng tay lên góc 90°.\n• Lỗi cần tránh: Dùng vai đè xuống thay vì cô lập tay sau.",
+      "en": "• Setup: Attach bar or rope at high pulley, pin elbows to your sides.\n• Execution: Exhale and press down until arms are straight. Inhale back to 90°.\n• Avoid: Letting elbows drift forward."
+    }
+  },
+  {
+    "id": "plank",
+    "muscle_group": "core",
+    "environment": "both",
+    "required_equipment": ["bodyweight"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Plank cẳng tay (Forearm Plank)",
+      "en": "Forearm Plank"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Chống hai cẳng tay vuông góc dưới vai, thân người tạo đường thẳng từ đầu đến gót chân.\n• Thực hiện: Siết chặt cơ bụng và mông, hít thở đều trong 30–60 giây mỗi hiệp.\n• Lỗi cần tránh: Võng lưng dưới hoặc nhô mông quá cao.",
+      "en": "• Setup: Rest on forearms with elbows directly under shoulders, body in a straight line.\n• Execution: Brace abs and glutes tightly while breathing steadily for 30–60s.\n• Avoid: Sagging lower back or piking hips."
+    }
+  },
+  {
+    "id": "dead_bug",
+    "muscle_group": "core",
+    "environment": "both",
+    "required_equipment": ["bodyweight"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Bụng Dead Bug (Dead Bug)",
+      "en": "Dead Bug"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Nằm ngửa, ép sát thắt lưng xuống sàn, hai tay giơ thẳng lên trần, gối co 90°.\n• Thực hiện: Thở ra, duỗi tay phải qua đầu và chân trái gần chạm sàn. Hít vào thu về, đổi bên.\n• Lỗi cần tránh: Nhấc thắt lưng hở khỏi sàn.",
+      "en": "• Setup: Lie on back, press lower back flat into the floor, arms up, knees bent 90°.\n• Execution: Exhale and extend opposite arm and leg slowly. Inhale back and switch sides.\n• Avoid: Letting the lower back arch off the mat."
+    }
+  },
+  {
+    "id": "mountain_climber",
+    "muscle_group": "core",
+    "environment": "both",
+    "required_equipment": ["bodyweight"],
+    "difficulty": "beginner",
+    "name": {
+      "vi": "Leo núi tại chỗ (Mountain Climber)",
+      "en": "Mountain Climber"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Vào tư thế hít đất cao, hai tay chống thẳng dưới vai.\n• Thực hiện: Luân phiên kéo gối trái và phải hướng về ngực với nhịp ổn định, thở đều.\n• Lỗi cần tránh: Nhảy hông lên xuống quá cao.",
+      "en": "• Setup: Start in a high plank with hands under shoulders.\n• Execution: Drive knees alternately toward your chest at a controlled pace while breathing steadily.\n• Avoid: Bouncing hips up and down."
+    }
+  },
+  {
+    "id": "hanging_knee_raise",
+    "muscle_group": "core",
+    "environment": "both",
+    "required_equipment": ["pullup_bar"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Treo xà nâng gối (Hanging Knee Raise)",
+      "en": "Hanging Knee Raise"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Treo người trên xà đơn, hai tay rộng bằng vai, siết nhẹ bụng.\n• Thực hiện: Thở ra, cuộn hông và nâng hai gối lên ngang ngực. Hít vào hạ chậm không đung đưa.\n• Lỗi cần tránh: Văng chân lấy đà.",
+      "en": "• Setup: Hang from a pull-up bar with shoulders engaged.\n• Execution: Exhale, curl pelvis and lift knees toward chest. Inhale and lower without swinging.\n• Avoid: Swinging legs for momentum."
+    }
+  },
+  {
+    "id": "cable_crunch",
+    "muscle_group": "core",
+    "environment": "gym",
+    "required_equipment": ["gym_cable"],
+    "difficulty": "intermediate",
+    "name": {
+      "vi": "Gập bụng dây cáp (Kneeling Cable Crunch)",
+      "en": "Kneeling Cable Crunch"
+    },
+    "instructions": {
+      "vi": "• Chuẩn bị: Quỳ trước máy cáp cao, giữ hai đầu dây thừng sát hai bên thái dương.\n• Thực hiện: Thở ra, cuộn cột sống gập bụng đưa khuỷu tay hướng về phía đùi (hông giữ cố định). Hít vào trở về.\n• Lỗi cần tránh: Kéo bằng lực hông ngồi xuống gót chân.",
+      "en": "• Setup: Kneel before a high cable pulley, hold rope ends beside your temples.\n• Execution: Exhale and flex your spine to crunch elbows toward thighs while keeping hips still. Inhale and return.\n• Avoid: Sitting hips back toward heels."
+    }
+  }
+]
